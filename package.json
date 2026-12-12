@@ -1,0 +1,13 @@
+{
+  "name": "cse134-hw6-portfolio",
+  "version": "1.0.0",
+  "description": "CSE 134 HW6: portfolio built with Eleventy",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.0"
+  }
+}

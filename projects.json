@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "project-1",
+    "title": "Project 1",
+    "summary": "Description of project 1 highlights.",
+    "description": "One paragraph for the detail page: what the project does, who it is for, and what you built or learned.",
+    "keywords": [
+      { "text": "C++", "type": "lang" },
+      { "text": "Algorithm", "type": "technical" },
+      { "text": "Prompt Engineering", "type": "soft" }
+    ],
+    "repo": "Heyo-world/cse134-hw5"
+  },
+  {
+    "slug": "project-2",
+    "title": "Project 2",
+    "summary": "Description of project 2 highlights.",
+    "description": "One paragraph for the detail page about project 2.",
+    "keywords": [
+      { "text": "Java", "type": "lang" },
+      { "text": "Embedded Software", "type": "technical" },
+      { "text": "Debugging", "type": "technical" }
+    ]
+  },
+  {
+    "slug": "project-3",
+    "title": "Project 3",
+    "summary": "Description of project 3 highlights.",
+    "description": "One paragraph for the detail page about project 3.",
+    "keywords": [
+      { "text": "Research", "type": "technical" },
+      { "text": "Interview", "type": "soft" },
+      { "text": "Code Planning", "type": "soft" }
+    ]
+  }
+]
